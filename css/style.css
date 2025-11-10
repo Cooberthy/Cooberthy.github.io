@@ -1,0 +1,87 @@
+header {
+  text-align: center;
+}
+main {
+  size: 1200px;
+  justify-content: center;
+}
+h1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+h2 {
+  font-size: 25px;
+}
+h3 {
+  font-size: 20px;
+}
+img {
+  height: 400px;
+  display: block;
+  margin: auto;
+}
+#start {
+  font-size: 50px;
+  padding: 10px;
+  background-color: greenyellow;
+}
+a {
+  text-decoration: none;
+  color: green;
+}
+#startscreen {
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+}
+div {
+  padding: 5px;
+  /* border: solid  green; */
+  margin: 10px;
+}
+#oney {
+  font-weight: bold;
+  display: inline;
+}
+#game {
+  display: flex;
+}
+#seashells {
+  height: 810px;
+  width: 400px;
+}
+#row2 {
+  height: 810px;
+  width: 400px;
+}
+#oilrig {
+  height: 300px;
+}
+#row3 {
+  height: 810px;
+  width: 400px;
+}
+#shop {
+  height: 525px;
+}
+.upgrade {
+  border: solid black;
+}
+.border {
+  border: solid black;
+}
+.inline {
+  display: inline;
+}
+#knapp {
+  width: 150px;
+  border-radius: 10px;
+  background-color: lightgreen;
+  padding: 1rem;
+}
+button {
+  border-radius: 5px;
+}
+#freemoneybutton {
+  visibility: hidden;
+}

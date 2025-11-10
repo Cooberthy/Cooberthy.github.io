@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>you_sell_seashells</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main id="game">
+      <div id="seashells">
+        <div>
+          <h1 id="oney" class="inline">Money:</h1>
+          <h1 id="money" class="inline">0</h1>
+        </div>
+        <div class="border">
+          <button id="gather" onclick="klikk()">
+            <h2>gather seashells</h2>
+          </button>
+          <button onclick="freemoney()" id="freemoneybutton">
+            win the game
+          </button>
+          <br />
+          <p class="inline">seashells</p>
+          <p id="shells" class="inline">0</p>
+          <br />
+          <p class="inline">price</p>
+          <p id="seasell" class="inline">1</p>
+          <!-- <br />
+          <button id="low" onclick="low()">lower</button>
+          <button id="high" onclick="high()">increase</button>
+          <br />
+          <p class="inline">public interest</p>
+          <p id="inter" class="inline">50%</p> -->
+          <br />
+          <button onclick="inflation()" id="inflation">
+            artificial inflation
+          </button>
+          <p id="inflationcost">cost 100</p>
+        </div>
+        <section id="child">
+          <div>
+            <h2>kids</h2>
+          </div>
+          <div class="border">
+            <button><h2 onclick="hirekid()" id="hirekid">hire kid</h2></button>
+            <br />
+            <p class="inline">cost</p>
+            <p id="kprice" class="inline">5</p>
+            <br />
+            <p class="inline">kids</p>
+            <p id="kids" class="inline">0</p>
+          </div>
+        </section>
+      </div>
+      <div id="row2">
+        <div id="oilrig">
+          <h2>oil rig</h2>
+          <div class="border">
+            <p class="inline">oil</p>
+            <p id="oilstash" class="inline">0ml</p>
+            <br />
+            <p class="inline">oil value per ml</p>
+            <p id="oilprice" class="inline">2000</p>
+            <br />
+            <button id="oilsell" onclick="startsell()">sell</button>
+            <button id="oilstop" onclick="stopsell()">stop</button>
+            <br />
+            <p class="inline">oil pumps</p>
+            <p id="pumps" class="inline">0</p>
+            <br />
+            <button>
+              <p onclick="buypump()" id="buypump">buy oil pumps</p>
+            </button>
+            <br />
+            <p class="inline">cost</p>
+            <p id="pumpprice" class="inline">300</p>
+          </div>
+        </div>
+        <div id="upgradeshop">
+          <h2>shop</h2>
+          <div class="border">
+            <br />
+            <div id="childunlock" class="upgrade">
+              <h2 class="inline">child labour</h2>
+              <p id="childlabourcost" class="inline">(25 money)</p>
+              <button><h3 onclick="childlabour()">buy</h3></button>
+              <p id="childdesc">
+                hire children to collect seashells and sell seashells for you
+              </p>
+            </div>
+            <div id="oiler" class="upgrade">
+              <h2 class="inline">oil rig</h2>
+              <p id="oilrigcost" class="inline">(10000 money)</p>
+              <button><h3 onclick="oilrig()">buy</h3></button>
+              <p id="oildesc">she sells seashells sell oil as well</p>
+            </div>
+            <div id="stonk" class="upgrade">
+              <h2 class="inline">stock market</h2>
+              <p class="inline">(250000 money)</p>
+              <button><h3 onclick="stonks()">buy</h3></button>
+              <p>unlock the stock market</p>
+            </div>
+            <div id="stores" class="upgrade">
+              <h2 class="inline">stores</h2>
+              <p id="storecost" class="inline">(1000000 money)</p>
+              <button><h3 onclick="stores()">buy</h3></button>
+              <p id="storedesc">
+                why limit yourself to only oil and seashells buy out stores and
+                sell everything
+              </p>
+            </div>
+            <div id="pres" class="upgrade">
+              <h2 class="inline">president</h2>
+              <p id="prescost" class="inline">(5000000 money)</p>
+              <button><h3 onclick="pres()">buy</h3></button>
+              <p id="presdesc">
+                run to be the president of the unanimous federation
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="row3">
+        <div id="stonks">
+          <h2>stocks</h2>
+          <div class="border">
+            <p class="inline">stocks:</p>
+            <p id="stock" class="inline">0</p>
+            <br />
+            <button onclick="buystock()"><p>buy</p></button>
+            <button onclick="sellstock()"><p>sell</p></button>
+            <button onclick="sellallstock()"><p>sell all</p></button>
+            <br />
+            <p class="inline">stock price:</p>
+            <p id="stockvalue" class="inline">100000</p>
+          </div>
+        </div>
+        <div id="store">
+          <h2 class="inline">stores:</h2>
+          <h2 id="storeamount" class="inline">0</h2>
+          <div class="border">
+            <p class="inline">store price</p>
+            <p id="storeprice" class="inline">100000</p>
+            <br />
+            <button onclick="buystore()"><p>buy stores</p></button>
+            <br />
+            <p class="inline">income per store</p>
+            <p id="storeincome" class="inline">50000</p>
+            <br />
+            <p class="inline">stock</p>
+            <p id="restock" class="inline">0</p>
+            <br />
+            <button onclick="restocking()"><h3>restock</h3></button>
+            <br />
+            <p class="inline">cost</p>
+            <p class="inline">10000</p>
+          </div>
+        </div>
+        <div id="president">
+          <h2>presidental campaign</h2>
+          <div class="border">
+            <p class="inline">votes</p>
+            <p id="votes" class="inline">0/1100000</p>
+            <br />
+            <p class="inline">aproval rating</p>
+            <p id="aproval" class="inline">0%</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
+<script src="javascript/script.js"></script>
